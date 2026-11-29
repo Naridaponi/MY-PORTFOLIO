@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân | Frontend Developer</title>
+    <link rel="stylesheet" href="BT5NNY.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         1. PRELOADER (GIỮ NGUYÊN HIỆU ỨNG MỞ TRANG)
+    ========================================= -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- =========================================
+         2. HEADER CỐ ĐỊNH KÍNH MỜ & HAMBURGER MENU
+    ========================================= -->
+    <header>
+        <div class="header-inner">
+            <h1>Nguyễn Như Ý</h1>
+
+            <!-- Checkbox ẩn & Nút Hamburger biến thành chữ X -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+            <label for="menu-toggle" class="hamburger" aria-label="Mở menu">
+                <span class="bar bar-top"></span>
+                <span class="bar bar-middle"></span>
+                <span class="bar bar-bottom"></span>
+            </label>
+
+            <nav>
+                <ul>
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#skills-projects">Kỹ năng & Dự án</a></li>
+                    <li><a href="#services">Dịch vụ</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================
+         PARALLAX BANNER: HÌNH HOA ANH ĐÀO & CÁNH HOA RƠI
+    ========================================= -->
+    <section class="parallax-banner">
+        <!-- Các cánh hoa anh đào rơi bồng bềnh bằng CSS thuần -->
+        <div class="sakura-container">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+        </div>
+
+        <div class="parallax-content">
+            <h2>Sắc Hồng Sáng Tạo & Đột Phá Giao Diện</h2>
+            <p>Biến mọi ý tưởng công nghệ thành trải nghiệm thị giác sống động và tinh tế</p>
+        </div>
+    </section>
+
+    <!-- =========================================
+         3. MAIN CONTENT
+    ========================================= -->
+    <main>
+
+        <!-- ABOUT: TYPING EFFECT THUẦN CSS & CARD FLIP 3D -->
+        <section id="about">
+            <h2>Giới thiệu bản thân</h2>
+
+            <!-- TYPING EFFECT: 100% CSS THUẦN (KHÔNG DÙNG JS), TỰ GÕ VÀ XÓA TUẦN HOÀN -->
+            <div class="typing-box">
+                <span class="typing-text">Tôi là một Web Developer đam mê sáng tạo...</span>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info">
+                    <p>
+                        Xin chào, tôi là một Frontend Developer luôn chú trọng vào việc viết mã sạch, tối ưu hiệu suất và đảm bảo tính khả dụng (Accessibility) cho mọi đối tượng người dùng.
+                    </p>
+                    <p>
+                        Với kinh nghiệm làm việc trong các dự án phong phú từ Landing Page đến Web App tương tác cao, tôi luôn hướng đến vẻ đẹp hài hòa giữa mỹ thuật giao diện và công nghệ cốt lõi.
+                    </p>
+                    <ul>
+                        <li><strong>Nơi ở:</strong> TP. Hồ Chí Minh, Việt Nam</li>
+                        <li><strong>Học vấn:</strong> Cử nhân Công nghệ Thông tin</li>
+                        <li><strong>Mục tiêu:</strong> Trở thành Senior Frontend Developer trong 3 năm tới</li>
+                    </ul>
+                </div>
+
+                <!-- CARD FLIP 3D: Lật 180 độ khi rê chuột -->
+                <div class="flip-card-wrapper">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <!-- Mặt trước -->
+                            <div class="flip-card-front">
+                                <div class="avatar-box">🌸</div>
+                                <h3>Nguyễn Như Ý</h3>
+                                <span class="badge">Frontend Developer</span>
+                                <p class="flip-hint">↻ Rê chuột để lật xem liên hệ</p>
+                            </div>
+                            <!-- Mặt sau -->
+                            <div class="flip-card-back">
+                                <h3>Thông Tin Nhân Sự</h3>
+                                <p><strong>Email:</strong> nguyennhuy@example.com</p>
+                                <p><strong>Điện thoại:</strong> (+84) 909 123 456</p>
+                                <p><strong>Kinh nghiệm:</strong> 3+ năm Web Dev</p>
+                                <p><strong>Trạng thái:</strong> Sẵn sàng nhận dự án mới</p>
+                                <a href="#contact" class="card-btn">Kết nối ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS & PROJECTS: ANIMATION KHI LƯỚT CHUỘT XUỐNG MỚI CHẠY THANH TIẾN ĐỘ -->
+        <section id="skills-projects" class="reveal">
+            <h2>Kỹ năng cốt lõi & Dự án tiêu biểu</h2>
+
+            <h3>Mức độ thành thạo Kỹ năng</h3>
+            <p class="skill-subtitle"><em>(Các thanh tiến độ sẽ tự động lướt chạy khi cuộn chuột đến vùng này)</em></p>
+
+            <div class="skill-bars-container">
+                <div class="skill-bar-item">
+                    <div class="skill-info">
+                        <span>HTML5 / CSS3</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-bar bar-html"></div></div>
+                </div>
+
+                <div class="skill-bar-item">
+                    <div class="skill-info">
+                        <span>CSS3 / SASS & Responsive Design</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-bar bar-css"></div></div>
+                </div>
+
+                <div class="skill-bar-item">
+                    <div class="skill-info">
+                        <span>JavaScript (ES6+) / TypeScript</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-bar bar-js"></div></div>
+                </div>
+
+                <div class="skill-bar-item">
+                    <div class="skill-info">
+                        <span>ReactJS / Next.js</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-bar bar-react"></div></div>
+                </div>
+
+                <div class="skill-bar-item">
+                    <div class="skill-info">
+                        <span>UI/UX Design (Figma / Adobe XD)</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-bar bar-ui"></div></div>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 2.2rem;">Danh sách kỹ năng bổ trợ</h3>
+            <ul class="skill-list">
+                <li>HTML5 / CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>TypeScript</li>
+                <li>ReactJS / Next.js</li>
+                <li>Tailwind CSS / SASS</li>
+                <li>Responsive Design</li>
+                <li>UI/UX Design</li>
+                <li>Figma / Adobe XD</li>
+                <li>Git / GitHub / GitLab</li>
+                <li>RESTful API Integration</li>
+            </ul>
+
+            <h3>Dự án tiêu biểu</h3>
+            <div class="projects-grid">
+                <article class="reveal">
+                    <h4>Website Quản Lý Bán Hàng</h4>
+                    <p>
+                        Xây dựng giao diện ReactJS tối ưu trải nghiệm người dùng
+                        và tốc độ tải trang. Tích hợp API thanh toán và hệ thống quản lý đơn hàng.
+                    </p>
+                    <p><em>Công nghệ: ReactJS, Redux, Tailwind CSS, REST API</em></p>
+                </article>
+
+                <article class="reveal">
+                    <h4>Landing Page Bất Động Sản</h4>
+                    <p>
+                        Thiết kế và lập trình website chuẩn SEO, Responsive trên
+                        mọi thiết bị. Tối ưu hóa hình ảnh và tăng tốc độ tải trang.
+                    </p>
+                    <p><em>Công nghệ: HTML5, SASS, JavaScript, Bootstrap</em></p>
+                </article>
+
+                <article class="reveal">
+                    <h4>Ứng dụng Theo Dõi Chi Tiêu</h4>
+                    <p>
+                        Phát triển web app giúp người dùng quản lý tài chính cá nhân, hiển thị biểu đồ trực quan và báo cáo thống kê.
+                    </p>
+                    <p><em>Công nghệ: Next.js, TypeScript, Chart.js, Firebase</em></p>
+                </article>
+
+                <article class="reveal">
+                    <h4>Nền tảng Học Trực Tuyến</h4>
+                    <p>
+                        Tham gia phát triển module phòng học ảo, tính năng thảo luận và hệ thống quản lý bài giảng.
+                    </p>
+                    <p><em>Công nghệ: ReactJS, Socket.io, Material UI</em></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="reveal">
+            <h2>Dịch vụ của tôi</h2>
+            <div class="services-container">
+                <div class="service-card reveal">
+                    <div class="service-icon">💻</div>
+                    <h3>Thiết kế Website</h3>
+                    <p>Xây dựng website chuẩn SEO, tốc độ siêu tốc và thân thiện với mọi công cụ tìm kiếm.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">⚡</div>
+                    <h3>Frontend Development</h3>
+                    <p>Phát triển giao diện bằng HTML, CSS, JavaScript, ReactJS chuẩn xác từ bản thiết kế Figma.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Tối ưu giao diện trên mọi màn hình Desktop, Tablet và Mobile cho trải nghiệm liền mạch.</p>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Thiết kế trải nghiệm người dùng hiện đại, nâng niu từng cảm xúc tương tác.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="reveal">
+            <h2>Liên hệ với tôi</h2>
+            <p>
+                Bạn đang tìm kiếm một Frontend Developer nhiệt huyết cho dự án sắp tới?
+                Hãy gửi email để chúng ta cùng tạo nên những sản phẩm thật ấn tượng nhé.
+            </p>
+            <p>
+                <strong>Email:</strong> nguyennhuy@example.com <br>
+                <strong>Điện thoại:</strong> (+84) 909 123 456 <br>
+                <strong>Địa chỉ:</strong> TP. Hồ Chí Minh, Việt Nam
+            </p>
+
+            <button id="contact-btn">
+                <span id="btn-text">Gửi Email Ngay</span>
+                <span class="loader-sm" id="btn-loader" style="display: none;"></span>
+            </button>
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         FLOATING ACTION BUTTON (FAB) PHẬP PHỒNG
+    ========================================= -->
+    <a href="#contact" class="fab-contact" title="Liên hệ ngay" aria-label="Liên hệ ngay">
+        <span class="fab-icon">💬</span>
+        <span class="fab-text">Liên hệ</span>
+    </a>
+
+    <!-- =========================================
+         4. FOOTER
+    ========================================= -->
+    <footer>
+        <p>&copy; 2026 Nguyễn Như Ý. All rights reserved.</p>
+        <ul>
+            <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com" target="_blank">GitHub</a></li>
+            <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+        </ul>
+    </footer>
+
+    <!-- =========================================
+         5. SCRIPT (GIỮ NGUYÊN LOAD TRANG VÀ QUAN SÁT SCROLL)
+    ========================================= -->
+    <script>
+        // A. Hiệu ứng mở màn rèm trượt khi vừa load xong trang (GIỮ NGUYÊN HOÀN TOÀN)
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                if (preloader) {
+                    preloader.classList.add('loaded');
+                }
+                // Kích hoạt animation xuất hiện header và about
+                document.body.classList.add('page-loaded');
+            }, 300);
+        });
+
+        // B. Scroll Reveal: Cuộn chuột đến đâu kích hoạt animation đến đó (kích hoạt thanh Skill Bar khi nhìn thấy)
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // C. Nút gửi thư có loading nhỏ
+        const contactBtn = document.getElementById('contact-btn');
+        const btnText = document.getElementById('btn-text');
+        const btnLoader = document.getElementById('btn-loader');
+
+        if (contactBtn) {
+            contactBtn.addEventListener('click', () => {
+                btnText.textContent = 'Đang mở email...';
+                btnLoader.style.display = 'inline-block';
+                contactBtn.style.pointerEvents = 'none';
+
+                setTimeout(() => {
+                    window.location.href = 'mailto:nguyennhuy@example.com';
+                    setTimeout(() => {
+                        btnText.textContent = 'Gửi Email Ngay';
+                        btnLoader.style.display = 'none';
+                        contactBtn.style.pointerEvents = 'auto';
+                    }, 1200);
+                }, 800);
+            });
+        }
+
+        // D. Tự đóng menu mobile khi chọn 1 link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                const toggle = document.getElementById('menu-toggle');
+                if (toggle) toggle.checked = false;
+            });
+        });
+    </script>
+
+</body>
+
+</html>
